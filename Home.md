@@ -10,4 +10,4 @@ More information can be found in file papper/jNode.pdf.
 
 jNode - framework przeznaczony dla języka programowania Java, który ułatwia tworzenie programów lepiej wykorzystujących dostępną moc obliczeniową. Został stworzony w oparciu o nieblokujący model komunikacji. Zastosowany model asynchroniczny wykorzystujący jednowątkową pętlę zdarzeń, wywołania zwrotne i możliwość skalowania horyzontalnego zapewniają, że programy napisane przy użyciu jNode są wydajniejsze od ich synchronicznych odpowiedników. Framework składa się z biblioteki użytkownika i środowiska uruchomieniowego. Biblioteka jest wykorzystywana do tworzenia programów użytkownika, które są dystrybuowane w postaci archiwum jar. Aplikacje uruchamiane są w dowolnej z działających instancji jNode.
 
-Więcej informacji można znaleźć w pliku papper/jNode.pdf
+Więcej informacji można znaleźć w pliku papper/jNode.pdf.
